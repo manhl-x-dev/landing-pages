@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#262626"/>
+      <stop offset="1" stop-color="#101010"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="pole" width="40" height="40" patternTransform="rotate(-25)" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="#fff"/>
+      <rect width="20" height="40" fill="#181818"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" rx="32" fill="url(#bg)"/>
+  <!-- dots -->
+  <circle cx="120" cy="150" r="4" fill="#fff" opacity="0.15"/>
+  <circle cx="680" cy="120" r="3" fill="#fff" opacity="0.12"/>
+  <circle cx="600" cy="200" r="2" fill="#fff" opacity="0.1"/>
+  <!-- left pole -->
+  <g>
+    <rect x="60" y="120" width="72" height="280" rx="36" fill="url(#pole)" stroke="#333" stroke-width="3"/>
+    <rect x="60" y="120" width="72" height="280" rx="36" fill="none" stroke="#fff" stroke-width="2" opacity="0.2"/>
+    <ellipse cx="96" cy="115" rx="28" ry="10" fill="#333"/>
+    <ellipse cx="96" cy="405" rx="28" ry="10" fill="#333"/>
+  </g>
+  <!-- right pole -->
+  <g opacity="0.95">
+    <rect x="668" y="120" width="72" height="280" rx="36" fill="url(#pole)" stroke="#333" stroke-width="3"/>
+    <ellipse cx="704" cy="115" rx="28" ry="10" fill="#333"/>
+    <ellipse cx="704" cy="405" rx="28" ry="10" fill="#333"/>
+  </g>
+  <!-- mirror arch -->
+  <g>
+    <path d="M250 900 L250 350 Q250 180 400 180 Q550 180 550 350 L550 900 Z" fill="#181818" stroke="#3a3a3a" stroke-width="4"/>
+    <path d="M275 880 L275 360 Q275 210 400 210 Q525 210 525 360 L525 880 Z" fill="#0a0a0a" stroke="#2a2a2a" stroke-width="2"/>
+    <!-- shine sweep -->
+    <path d="M320 210 L380 210 L320 880 L260 880 Z" fill="url(#shine)" opacity="0.5"/>
+    <!-- face -->
+    <ellipse cx="400" cy="430" rx="85" ry="95" fill="none" stroke="#fff" stroke-width="7"/>
+    <path d="M330 540 Q400 580 470 540 L460 660 Q400 685 340 660 Z" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>
+    <!-- haircut line -->
+    <path d="M320 400 Q400 350 480 400" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <!-- scissors -->
+    <g transform="translate(500,300)">
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#fff" stroke-width="5"/>
+      <circle cx="0" cy="32" r="14" fill="none" stroke="#fff" stroke-width="5"/>
+      <line x1="10" y1="8" x2="60" y2="-20" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      <line x1="10" y1="24" x2="60" y2="52" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <!-- sparkles -->
+    <text x="300" y="300" font-size="28" fill="#fff" opacity="0.9">✦</text>
+    <text x="510" y="500" font-size="20" fill="#fff" opacity="0.7">✦</text>
+    <text x="350" y="620" font-size="24" fill="#fff" opacity="0.6">✦</text>
+  </g>
+  <!-- chair base -->
+  <rect x="150" y="880" width="500" height="70" rx="20" fill="#2e2e2e"/>
+  <rect x="150" y="880" width="500" height="20" rx="10" fill="#3d3d3d"/>
+  <!-- rating card -->
+  <g>
+    <rect x="70" y="620" width="220" height="64" rx="18" fill="#181818" stroke="#333" stroke-width="2"/>
+    <text x="95" y="660" font-size="30">⭐</text>
+    <text x="135" y="662" font-size="26" fill="#fff" font-family="sans-serif" font-weight="bold">4.7 · 119</text>
+  </g>
+  <!-- whatsapp card -->
+  <g>
+    <rect x="510" y="700" width="220" height="64" rx="18" fill="#fff"/>
+    <circle cx="545" cy="732" r="14" fill="none" stroke="#000" stroke-width="3"/>
+    <text x="570" y="741" font-size="22" fill="#000" font-family="sans-serif" font-weight="bold">WhatsApp</text>
+    <circle cx="705" cy="732" r="8" fill="#22c55e"/>
+  </g>
+  <text x="400" y="975" text-anchor="middle" font-size="20" fill="#888" font-family="sans-serif">Kemo Salon — Premium Hero Concept</text>
+</svg>

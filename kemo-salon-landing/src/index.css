@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream text-ink font-body antialiased;
+}
+
+[dir='rtl'] body,
+[dir='rtl'] {
+  font-family: 'Cairo', 'Inter', system-ui, sans-serif;
+}
