@@ -13,3 +13,4 @@ cd <folder>
 pnpm install
 pnpm run build
 ```
+- salon-249-riyadh/ — صالون 249 للحلاقة، حي الورود الرياض (صفحة static بصور حقيقية)
